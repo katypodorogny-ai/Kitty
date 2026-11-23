@@ -17,6 +17,7 @@
     },
 
 
+
     {
       "_id": "1",
       "name": "Maine Coon",
@@ -51,6 +52,42 @@
       "description": "Hairless, affectionate, very social, and seeks warmth; any skin color (from pink to black or spotted).",
       "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwrx0toSSHosbcRhncBBicMPvsv966PaJ40grWdIfQ6Q&s=10",
       "balance": 221543
+    },
+    {
+      "_id": 4,
+      "name": "Diso",
+      "surname": "Tricolor, sweet and affectionate",
+      "photo_url": "https://catsafety.ru/lyubopytnoe-o-koshkax/mozhet-li-kot-byt-tryoxcvetnym/",
+      "balance": 88
+    },
+    {
+      "_id": 6,
+      "name": "Mitsi",
+      "surname": "The British woman is proud and majestiBritish Shorthair, proud and majesticc",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLLEJsk1z4x9ZZX4-htPlOf8OaSwjGzsbPdpcX9Z516A&s=10",
+      "balance": 6666
+    },
+    {
+      "_id": 8,
+      "name": "Bass",
+      "surname": "Meow meoooow meiiow meow, meeeow meow miieow",
+      "photo_url": "https://t-j.ru/cat-rustic-prishel-podkrepitsia/",
+      "balance": 99999999999999999999999999999999999
+    },
+    {
+      "_id": 10,
+      "name": "Mariana Vasilintta 76 divitana",
+      "surname": "Not for sale",
+      "photo_url": "https://koshka.top/11196-koshka-v-korone.html",
+      "balance": 1010100101010011010101011010010010101000111100
+    },
+    {
+      "_id": 12,
+      "name": "Daniels",
+      "surname": "Sphynx, hairless, hypoallergenic",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQey8-uEO91Z-2OlBwVgzaIj55YCsRUn4bHAP-cpnka439vNYf52RhaFCPxVu3t4h8JSYirU_ymqJOswhTxUmkqEsDFx2ZFt1u4HLJF24whMg&s=10",
+      "balance": 6000
+
     }
 
   ]
