@@ -14,6 +14,43 @@
       "surname": "Back, evil",
       "photo_url": "https://en.wikipedia.org/wiki/Black_cat",
       "balance": 1
+    },
+
+
+    {
+      "_id": "1",
+      "name": "Maine Coon",
+      "description": "Large, calm, and friendly; usually tabby (striped), ginger, or black.",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxBpJN_ydzieZzhwkUq9VJWlaGw2HCItzaZVBTPQix8HjIVyXQA1jRNMld&s=10",
+      "balance": 3141.60
+    },
+    {
+      "_id": "3",
+      "name": "British Shorthair",
+      "description": "Independent, placid, and plush-coated; classic blue-gray color.",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr9z8Y8067aPNf6-tZWmMmbA8JX0A8YYyUCMjrCYOjxUCiT2JzYBQVyet9&s=10",
+      "balance": 3190.61
+    },
+    {
+      "_id": "5",
+      "name": "Siamese",
+      "description": "Active, vocal (talkative), and loyal; light coat with dark ears, face, and paws (colorpoint).",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVQpPdTwjoaHG3-MoSZWm8hNAgPAAlhz8rzXqDY0lJcZFgnVkTabjLFUSM&s=10",
+      "balance": 1457.81
+    },
+    {
+      "_id": "7",
+      "name": "Bengal",
+      "description": "Hyperactive, playful, and loves water; golden-orange coat with leopard spots.",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy091sioLj-zrg0aEKlCGkh1jHVHkHvW2Qt2C321CgsJrdFLRLSje1zrib&s=10",
+      "balance": 3933.04
+    },
+    {
+      "_id": "9",
+      "name": "Sphynx",
+      "description": "Hairless, affectionate, very social, and seeks warmth; any skin color (from pink to black or spotted).",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwrx0toSSHosbcRhncBBicMPvsv966PaJ40grWdIfQ6Q&s=10",
+      "balance": 221543
     }
 
   ]
