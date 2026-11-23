@@ -16,63 +16,70 @@
       "balance": 1
     },
     {
-      "_id": 3,
+      "id": 3,
       "name": "British Shorthair",
       "description": "Independent, placid, and plush-coated; classic blue-gray color.",
       "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr9z8Y8067aPNf6-tZWmMmbA8JX0A8YYyUCMjrCYOjxUCiT2JzYBQVyet9&s=10",
       "balance": 3190.61
     },
     {
-      "_id": 4,
+      "id": 4,
       "name": "Diso",
       "surname": "Tricolor, sweet and affectionate",
       "photo_url": "https://catsafety.ru/lyubopytnoe-o-koshkax/mozhet-li-kot-byt-tryoxcvetnym/",
       "balance": 88
     },
     {
-      "_id": 5,
+      "id": 5,
       "name": "Siamese",
       "description": "Active, vocal (talkative), and loyal; light coat with dark ears, face, and paws (colorpoint).",
       "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVQpPdTwjoaHG3-MoSZWm8hNAgPAAlhz8rzXqDY0lJcZFgnVkTabjLFUSM&s=10",
       "balance": 1457.81
     },
     {
-      "_id": 6,
+      "id": 6,
       "name": "Mitsi",
       "surname": "The British woman is proud and majestiBritish Shorthair, proud and majesticc",
       "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLLEJsk1z4x9ZZX4-htPlOf8OaSwjGzsbPdpcX9Z516A&s=10",
       "balance": 6666
     },
     {
-      "_id": 7,
+      "id": 7,
       "name": "Bengal",
       "description": "Hyperactive, playful, and loves water; golden-orange coat with leopard spots.",
       "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy091sioLj-zrg0aEKlCGkh1jHVHkHvW2Qt2C321CgsJrdFLRLSje1zrib&s=10",
       "balance": 3933.04
     },
     {
-      "_id": 8,
+      "id": 8,
       "name": "Bass",
       "surname": "Meow meoooow meiiow meow, meeeow meow miieow",
       "photo_url": "https://t-j.ru/cat-rustic-prishel-podkrepitsia/",
       "balance": 99999999999999999999999999999999999
     },
     {
-      "_id": 9,
+      "id": 9,
       "name": "Sphynx",
       "description": "Hairless, affectionate, very social, and seeks warmth; any skin color (from pink to black or spotted).",
       "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwrx0toSSHosbcRhncBBicMPvsv966PaJ40grWdIfQ6Q&s=10",
       "balance": 221543
     },
     {
-      "_id": 10,
+      "id": 10,
       "name": "Mariana Vasilintta 76 divitana",
       "surname": "Not for sale",
       "photo_url": "https://koshka.top/11196-koshka-v-korone.html",
       "balance": 1010100101010011010101011010010010101000111100
     },
     {
-      "_id": 12,
+      "id": 11,
+      "name": "Maine Coon",
+      "description": "Large, calm, and friendly; usually tabby (striped), ginger, or black.",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxBpJN_ydzieZzhwkUq9VJWlaGw2HCItzaZVBTPQix8HjIVyXQA1jRNMld&s=10",
+      "balance": 3141.60
+    },
+    {
+      "id": 12,
       "name": "Daniels",
       "surname": "Sphynx, hairless, hypoallergenic",
       "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQey8-uEO91Z-2OlBwVgzaIj55YCsRUn4bHAP-cpnka439vNYf52RhaFCPxVu3t4h8JSYirU_ymqJOswhTxUmkqEsDFx2ZFt1u4HLJF24whMg&s=10",
