@@ -1,5 +1,11 @@
 {
   "Kitty":[
-    
+    {
+      "id": 2,
+      "name": "Viliam",
+      "surname": "Back, evil",
+      "photo_url": "https://en.wikipedia.org/wiki/Black_cat",
+      "balance": 1
+    }
   ]
 }
