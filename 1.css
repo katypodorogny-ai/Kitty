@@ -1,6 +1,38 @@
 body{
+    background-color: mistyrose;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+#cat{
     background-color: bisque;
     flex-direction: column;
     display: flex;
+
+    border-radius: 30px;
+    border: 1px solid black;
+
+
+}
+#name{
+    color: saddlebrown;
+}
+#card{
+    background-color: lightgoldenrodyellow;
+    flex-direction: column;
+    display: flex;
+    width: 250px;
+    height: 500px;
+    margin: 40px;
+    border-radius: 30px;
+    border: 1px solid black;
+
+}
+h1{
+    flex-direction: column;
+    display: flex;
+
 
 }
