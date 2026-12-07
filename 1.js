@@ -1,7 +1,8 @@
 let url="https://raw.githubusercontent.com/katypodorogny-ai/Kitty/def/db.json"
 let div=document.getElementById("cat")
-
-fetch(url)
+let kor=document.getElementById("kor")
+let spisok=[]
+fetch(url, )
     .then(async function (w) {
         let t = await w.json()
         console.log(t)
@@ -14,6 +15,7 @@ fetch(url)
 
 function draw(t) {
     t.forEach(function (tupe){
+
         div.innerHTML += `
         <div id="card">
         <p id="name">${tupe.name}</p>
@@ -21,10 +23,18 @@ function draw(t) {
         <p id="surname">${tupe.surname}</p>
         <img id="photo" src="${tupe.photo_url}">
         <p id="balance">${tupe.balance}</p>
+        <BUTTON class="button" onclick="Buy()">Купить</BUTTON>
      </div>`
+
     })
 
 
 
 
+}
+function Buy(){
+    let parent = this.closest("#card");
+    let name = parent.find("#name");
+    let balance = parent.find(".balance");
+    
 }
