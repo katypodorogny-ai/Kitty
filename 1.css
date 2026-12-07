@@ -8,8 +8,8 @@ body{
 }
 #cat{
     background-color: bisque;
-    flex-direction: column;
-    display: flex;
+    display: grid;
+    grid-template-columns: auto auto auto;
 
     border-radius: 30px;
     border: 1px solid black;
@@ -23,12 +23,17 @@ body{
     background-color: lightgoldenrodyellow;
     flex-direction: column;
     display: flex;
-    width: 250px;
-    height: 500px;
+    width: auto;
+    height: auto;
     margin: 40px;
     border-radius: 30px;
     border: 1px solid black;
+    max-width: 400px;
+    align-items: center;
 
+}
+#photo{
+    width: 200px;
 }
 h1{
     flex-direction: column;
