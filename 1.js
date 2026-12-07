@@ -21,6 +21,7 @@ function draw(t) {
         <p id="surname">${tupe.surname}</p>
         <img id="photo" src="${tupe.photo_url}">
         <p id="balance">${tupe.balance}</p>
+        <BUTTON class="button"></BUTTON>
      </div>`
     })
 
