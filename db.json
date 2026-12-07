@@ -1,10 +1,9 @@
-{
-  "Kitty":[
+[
     {
       "id": 1,
       "name": "Аравийский мау",
       "surname" : "милый, пушистый , хороший",
-      "photo_url" : "https://ru.wikipedia.org/wiki/%D0%90%D1%80%D0%B0%D0%B2%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%B0%D1%83",
+      "photo_url" : "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSiD7uZ-yNBGtrQ1hS31ELke3dpQ3svjNtSPfyq3ZYcAll8n3dkjJooGQ&s=10",
       "balance" : "100000"
     },
     {
@@ -12,13 +11,13 @@
       "id": 2,
       "name": "Viliam",
       "surname": "Back, evil",
-      "photo_url": "https://en.wikipedia.org/wiki/Black_cat",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8aJQruntQ7TXGTQW15Zh2SAwx-tXd16RCZohYklYe5UCnGNYwmVrx6MQ&s=10",
       "balance": 1
     },
     {
       "id": 3,
       "name": "British Shorthair",
-      "description": "Independent, placid, and plush-coated; classic blue-gray color.",
+      "surname": "Independent, placid, and plush-coated; classic blue-gray color.",
       "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr9z8Y8067aPNf6-tZWmMmbA8JX0A8YYyUCMjrCYOjxUCiT2JzYBQVyet9&s=10",
       "balance": 3190.61
     },
@@ -26,13 +25,13 @@
       "id": 4,
       "name": "Diso",
       "surname": "Tricolor, sweet and affectionate",
-      "photo_url": "https://catsafety.ru/lyubopytnoe-o-koshkax/mozhet-li-kot-byt-tryoxcvetnym/",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyZq6jZoyTEOJ9o-01w6-dvHdV0qlsY7nYTltk9PZPRo7SZmtKjEB0WnU&s=10",
       "balance": 88
     },
     {
       "id": 5,
       "name": "Siamese",
-      "description": "Active, vocal (talkative), and loyal; light coat with dark ears, face, and paws (colorpoint).",
+      "surname": "Active, vocal (talkative), and loyal; light coat with dark ears, face, and paws (colorpoint).",
       "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVQpPdTwjoaHG3-MoSZWm8hNAgPAAlhz8rzXqDY0lJcZFgnVkTabjLFUSM&s=10",
       "balance": 1457.81
     },
@@ -40,13 +39,13 @@
       "id": 6,
       "name": "Mitsi",
       "surname": "The British woman is proud and majestiBritish Shorthair, proud and majesticc",
-      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLLEJsk1z4x9ZZX4-htPlOf8OaSwjGzsbPdpcX9Z516A&s=10",
+      "photo_url": "https://thumbs.dreamstime.com/b/proud-scottish-fold-grey-cat-portrait-vertical-proud-scottish-fold-grey-cat-portrait-vertical-465711335.jpg",
       "balance": 6666
     },
     {
       "id": 7,
       "name": "Bengal",
-      "description": "Hyperactive, playful, and loves water; golden-orange coat with leopard spots.",
+      "surname": "Hyperactive, playful, and loves water; golden-orange coat with leopard spots.",
       "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRy091sioLj-zrg0aEKlCGkh1jHVHkHvW2Qt2C321CgsJrdFLRLSje1zrib&s=10",
       "balance": 3933.04
     },
@@ -54,13 +53,13 @@
       "id": 8,
       "name": "Bass",
       "surname": "Meow meoooow meiiow meow, meeeow meow miieow",
-      "photo_url": "https://t-j.ru/cat-rustic-prishel-podkrepitsia/",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjoiNdMG_RWUM_iSlGgWN7h_ern5nblOH4JrTW54qjIbcvFC2GUksrfgI&s=10",
       "balance": 99999999999999999999999999999999999
     },
     {
       "id": 9,
       "name": "Sphynx",
-      "description": "Hairless, affectionate, very social, and seeks warmth; any skin color (from pink to black or spotted).",
+      "surname": "Hairless, affectionate, very social, and seeks warmth; any skin color (from pink to black or spotted).",
       "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwrx0toSSHosbcRhncBBicMPvsv966PaJ40grWdIfQ6Q&s=10",
       "balance": 221543
     },
@@ -68,13 +67,13 @@
       "id": 10,
       "name": "Mariana Vasilintta 76 divitana",
       "surname": "Not for sale",
-      "photo_url": "https://koshka.top/11196-koshka-v-korone.html",
+      "photo_url": "https://i.pinimg.com/564x/6c/c4/b4/6cc4b42d17e1716282a138d1d93028cf.jpg",
       "balance": 1010100101010011010101011010010010101000111100
     },
     {
       "id": 11,
       "name": "Maine Coon",
-      "description": "Large, calm, and friendly; usually tabby (striped), ginger, or black.",
+      "surname": "Large, calm, and friendly; usually tabby (striped), ginger, or black.",
       "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxBpJN_ydzieZzhwkUq9VJWlaGw2HCItzaZVBTPQix8HjIVyXQA1jRNMld&s=10",
       "balance": 3141.60
     },
@@ -85,7 +84,78 @@
       "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQey8-uEO91Z-2OlBwVgzaIj55YCsRUn4bHAP-cpnka439vNYf52RhaFCPxVu3t4h8JSYirU_ymqJOswhTxUmkqEsDFx2ZFt1u4HLJF24whMg&s=10",
       "balance": 6000
 
-    }
+    },
+    {
 
+      "id": 13,
+      "name": "Ddddad",
+      "surname": "dhjtyhlgffdkgjttjhidiiiiiiiiiiiiiiiiiiiiiiiiiiuuuuuuuuuujknm ndf rnbrmrh",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjUUFMbM3SdOPU_w_YOx-O5X-D4wrSydjhh6eHiXoEkQ&s=10",
+      "balance": 1212333333322222222222221
+
+    },
+    {
+      "id": 14,
+      "name": "Mama",
+      "surname": "Go hom!",
+      "photo_url": "https://i.pinimg.com/236x/c8/cc/24/c8cc24bba37a25c009647b8875aae0e3.jpg",
+      "balance": 5032
+
+    },
+    {
+      "id": 15,
+      "name": "Михалыч",
+      "surname": "Чо я тут забыл",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1qis-4A1blGgMjq1Si5Nc5FekVuMwNTJqE7PRjlAw6Ig-bVxXIsdDXnE&s=10",
+      "balance": 100
+
+    },
+    {
+      "id": 16,
+      "name": "Ass",
+      "surname": "Wvaaaaahahahahahahhahahahahahaha",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpbCpKb9_0vFBkb0LUQb3YH5Va3TR0Qf1E6J_8UWKxLTITe58e8GYiPyk&s=10",
+      "balance": 384368627429
+
+    },
+    {
+      "id": 17,
+      "name": "Lykoi (\"werewolf cat\")",
+      "surname": "a rare breed with a partially hairless coat and a mask-like pattern around the eyes, known for its strong hunting drive and the loyalty of a watchdog.",
+      "photo_url": "https://cfa.org/wp-content/uploads/2024/06/2024-bw1r-SviatoslavPersona.webp",
+      "balance": 6000
+
+    },
+    {
+      "id": 18,
+      "name": "Toyger",
+      "surname": "a miniature domestic \"tiger\" with bold stripes on a golden coat, bred specifically to resemble a wild predator while keeping a gentle, laid-back temperament.",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlMBOHzZq1b4KZXb5rkJLss_2bdVwIAW1rKF_sQ3TvwQ&s=10",
+      "balance": 6000
+
+    },
+    {
+      "id": 19,
+      "name": "LaPerm",
+      "surname": "a cat with a distinctive curly coat that looks like a perm, celebrated for its endless curiosity and habit of perching on its owner's shoulders.",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQtZPXvq2K3vST2jBU52OeGbv17-agbKwgdtwUQALW-Q&s=10",
+      "balance": 6000
+
+    },
+    {
+      "id": 20,
+      "name": "Serengeti",
+      "surname": "a long-legged, spotted cat with oversized ears, developed without any wild cat blood to mimic the striking look of an African serval.",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcLuszSuyHvnFzdSB-8DEVDLE54CCUwtI7ttwH1UR8ZQ&s=10",
+      "balance": 6000
+
+    },
+    {
+      "id": 21,
+      "name": "Kinkalow",
+      "surname": "a tiny munchkin cat with short legs and curled-back ears that retains the appearance and playfulness of a small kitten well into adulthood.",
+      "photo_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWW7owpB49bq-GeIuSHzwGUUwWvBcn6hmETTQ_qjbQwg&s=10",
+      "balance": 6000
+    }
   ]
-}
+

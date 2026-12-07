@@ -1,0 +1,43 @@
+body{
+    background-color: mistyrose;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+#cat{
+    background-color: bisque;
+    display: grid;
+    grid-template-columns: auto auto auto;
+
+    border-radius: 30px;
+    border: 1px solid black;
+
+
+}
+#name{
+    color: saddlebrown;
+}
+#card{
+    background-color: lightgoldenrodyellow;
+    flex-direction: column;
+    display: flex;
+    width: auto;
+    height: auto;
+    margin: 40px;
+    border-radius: 30px;
+    border: 1px solid black;
+    max-width: 400px;
+    align-items: center;
+
+}
+#photo{
+    width: 200px;
+}
+h1{
+    flex-direction: column;
+    display: flex;
+
+
+}
