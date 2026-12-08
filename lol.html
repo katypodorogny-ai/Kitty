@@ -6,12 +6,29 @@
 
     <title>Kitty</title>
     <link rel="stylesheet" href="1.css">
-    <script src="1.js" defer></script>
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="1.js" defer></script>
 </head>
 <body>
-<h1>KITTY</h1>
-<button id="kor">Корзинка</button>
+<header>
+    <h1>KITTY</h1>
+    <button id="kor" onclick="Kor()">🛍️</button>
+    <div id="cartPopup" hidden>
+        <h3>Корзина</h3>
+        <div id="cartItems">
+            <p>Название</p>
+            <p>Цена</p>
+            <p>Количество</p>
+
+        </div>
+        <p>
+            Общая сумма:
+            <span id="cartTotal">0</span>
+        </p>
+        <button id="buyAll">Купить</button>
+    </div>
+</header>
+
 <div id="cat">
 
 

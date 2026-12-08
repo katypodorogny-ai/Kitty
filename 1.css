@@ -1,43 +1,138 @@
-body{
+body {
+    margin: 0;
+    padding-top: 90px;
     background-color: mistyrose;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    box-sizing: border-box;
+
     display: flex;
     justify-content: center;
     align-items: center;
-    flex-direction: column;
 
+    padding: 0 25px;
+    background-color: rgb(180, 140, 210);
+    border-bottom: 1px solid black;
+
+    z-index: 1000;
 }
-#cat{
+
+h1 {
+    margin: 0;
+}
+#kor {
+    position: absolute;
+    right: 25px;
+    cursor: pointer;
+}
+
+#cartPopup {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 25px;
+
+    width: 450px;
+    max-height: 70vh;
+    overflow-y: auto;
+    box-sizing: border-box;
+
+    padding: 20px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+
+    z-index: 1001;
+}
+#cartPopup[hidden] {
+    display: none;
+}
+#cat {
     background-color: bisque;
+
     display: grid;
-    grid-template-columns: auto auto auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
 
+    width: min(1200px, calc(100% - 40px));
+    margin: 20px auto;
+    padding: 20px;
+
+    box-sizing: border-box;
     border-radius: 30px;
     border: 1px solid black;
-
-
 }
-#name{
-    color: saddlebrown;
-}
-#card{
+
+#card {
     background-color: lightgoldenrodyellow;
-    flex-direction: column;
+
     display: flex;
-    width: auto;
-    height: auto;
-    margin: 40px;
-    border-radius: 30px;
-    border: 1px solid black;
-    max-width: 400px;
+    flex-direction: column;
     align-items: center;
 
+    width: auto;
+    max-width: 400px;
+    min-width: 0;
+
+    margin: 0;
+    padding: 20px;
+
+    box-sizing: border-box;
+    border-radius: 30px;
+    border: 1px solid black;
 }
-#photo{
+
+#name {
+    color: saddlebrown;
+}
+
+#photo {
     width: 200px;
+    max-width: 100%;
+    height: auto;
 }
-h1{
-    flex-direction: column;
-    display: flex;
+#cartItems {
+    display: grid;
+     grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0px;
+    align-items: center;
+    p{
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0;
+    padding: 12px 10px;
+    text-align: center;
+    border-bottom: 1px solid rosybrown;
+    }
+}
+
+#cartItems p:nth-child(3n+1), #cartItems p:nth-child(3n+2) {
+    border-right: 1px solid rosybrown;
+}
 
 
+
+
+
+
+
+/* прикольная шняга от ии */
+
+@media (max-width: 900px) {
+    #cat {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    #cat {
+        grid-template-columns: 1fr;
+    }
 }
