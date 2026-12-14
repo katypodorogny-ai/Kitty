@@ -1,6 +1,7 @@
 let url="https://raw.githubusercontent.com/katypodorogny-ai/Kitty/def/db.json"
 let div=document.getElementById("cat")
 let kor=document.getElementById("cartItems")
+
 let spisok=[]
 fetch(url, )
     .then(async function (w) {
@@ -48,20 +49,28 @@ function Buy(byt){
             quantity: 1
         });
     }
-    kor.innerHTML = `
-            <p>Название</p>
-            <p>Цена</p>
-            <p>Количество</p>`;
+    cartItems.innerHTML = "";
     spisok.forEach(function (tupe){
 
         kor.innerHTML += `
-            <p>${tupe.name}</p>
-            <p>${tupe.balance}</p>
-            <p>${tupe.quantity}</p>
-        `;
+        <div id="tovar">
+        <p id="name">${tupe.name}:</p>
+        <p id="balance">${tupe.balance}</p>
+        <p id="quantity">${tupe.quantity}</p>
+     </div>`
 
     })
+    let vel=0;
+    spisok.forEach(function (tupe){
+    vel+=tupe.balance*tupe.quantity
+    })
+    $('#cartTotal').text(vel)
 }
 
 function Kor(){
-cartPopup.hidden = !cartPopup.hidden;}
+cartPopup.hidden = !cartPopup.hidden;
+}
+function BuyAll(){
+spisok=[]
+cartItems.innerHTML = "";
+$('#cartTotal').text(0)}

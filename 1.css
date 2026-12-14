@@ -36,7 +36,7 @@ h1 {
     top: calc(100% + 10px);
     right: 25px;
 
-    width: 450px;
+    width: 350px;
     max-height: 70vh;
     overflow-y: auto;
     box-sizing: border-box;
@@ -97,25 +97,34 @@ h1 {
     max-width: 100%;
     height: auto;
 }
-#cartItems {
-    display: grid;
-     grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
-    gap: 0px;
-    align-items: center;
-    p{
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    margin: 0;
-    padding: 12px 10px;
-    text-align: center;
-    border-bottom: 1px solid rosybrown;
+#tovar{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    overflow-wrap: anywhere;
+    word-break: break-all;
+    overflow-wrap: anywhere;
+    background-color: rgb(255,180,200);
+    padding: 12px;
+    border: 3px solid rgb(255,100,255);
+    border-radius: 20px;
+    margin-top: 10px;
+
+    #quantity{
+    margin-left: 10px;
+    color: rgb(150,0,150);
+    }
+
+    #name{
+    margin-right: 10px;
+    color: rgb(150,0,150);
+    }
+
+    #balance{
+    color: rgb(150,0,150);
     }
 }
 
-#cartItems p:nth-child(3n+1), #cartItems p:nth-child(3n+2) {
-    border-right: 1px solid rosybrown;
-}
 
 
 
